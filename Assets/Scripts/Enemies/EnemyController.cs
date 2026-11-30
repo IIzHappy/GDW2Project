@@ -102,6 +102,11 @@ public class EnemyController : MonoBehaviour
     //Checks if the player is within range to attack
     protected virtual void FindPlayer()
     {
+        if (player == null)
+        {
+            Destroy(gameObject);
+            return;
+        }
         toPlayer = player.transform.position - transform.position;
         inRange = (toPlayer.sqrMagnitude <= reach);
     }

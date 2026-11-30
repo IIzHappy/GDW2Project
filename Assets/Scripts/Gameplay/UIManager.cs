@@ -112,9 +112,9 @@ public class UIManager : MonoBehaviour
     }
     public void MainMenu()
     {
-        Destroy(gameObject);
         ReturnToMainMenu?.Invoke();
         Time.timeScale = 1;
+        Destroy(gameObject);
     }
     public void QuitGame()
     {

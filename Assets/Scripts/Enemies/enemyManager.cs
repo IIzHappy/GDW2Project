@@ -60,10 +60,11 @@ public class enemyManager : MonoBehaviour
         _waveSpawns = 0;
         _waveSpawned = 0;
 
+        /*
         foreach(Transform child in transform)
         {
             Destroy(child.gameObject);
-        }
+        }*/
     }
 
     public void LoadLevel(List<EnemyWave> enemyWaves)
