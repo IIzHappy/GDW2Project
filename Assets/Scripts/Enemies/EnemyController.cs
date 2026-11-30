@@ -128,6 +128,7 @@ public class EnemyController : MonoBehaviour
                 Instantiate(drop, transform.position, Quaternion.Euler(0, 0, 0));
             }
             enemyManager.Instance.EnemyDeath(_isBoss);
+            MyPlugin.AddKill();
             Destroy(gameObject);
         }
     }

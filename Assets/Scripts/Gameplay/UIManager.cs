@@ -22,6 +22,11 @@ public class UIManager : MonoBehaviour
     [SerializeField] GameObject LoseScreen;
 
     public static event Action ReturnToMainMenu;
+   // dirty flag vars
+    private float previousHealth = -1f;
+    private float previousShootCD = -1f;
+    private float previousDashCD = -1f;
+    
 
     void Awake()
     {
@@ -51,17 +56,31 @@ public class UIManager : MonoBehaviour
 
     public void UpdateHealth(float fillAmount)
     {
-        healthBar.fillAmount = fillAmount;
+        if (!Mathf.Approximately(previousHealth, fillAmount))
+        {
+
+            healthBar.fillAmount = fillAmount;
+            previousHealth = fillAmount;
+        }
     }
 
     public void UpdateShootCD(float fillAmount)
     {
-        shootCooldown.fillAmount = fillAmount;
+        if (!Mathf.Approximately(previousShootCD, fillAmount)){
+            shootCooldown.fillAmount = fillAmount;
+            previousShootCD = fillAmount;
+        }
+       
     }
 
     public void UpdateDodgeCD(float fillAmount)
     {
-        dashCooldown.fillAmount = fillAmount;
+        if (!Mathf.Approximately(previousDashCD, fillAmount))
+        {
+            dashCooldown.fillAmount = fillAmount;
+            previousDashCD = fillAmount;
+        }
+        
     }
 
     public void UpdateProgress(int waves, int enemies, int bosses)

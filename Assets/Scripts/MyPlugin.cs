@@ -12,4 +12,12 @@ public static class MyPlugin
     public static extern float GetSurvivalTime();
     [DllImport("DucknCoverDLL")]
     public static extern int GetSurvivalRating();
+    [DllImport("DucknCoverDLL")]
+    public static extern void AddKill();
+
+    [DllImport("DucknCoverDLL")]
+    public static extern int GetKillCount();
+
+    [DllImport("DucknCoverDLL")]
+    public static extern void ResetKillCount();
 }
