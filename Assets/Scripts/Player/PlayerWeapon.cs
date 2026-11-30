@@ -46,11 +46,11 @@ public class PlayerWeapon : MonoBehaviour
             _pool.Add(proj);
         }
 
-        proj.SetActive(true);
         proj.transform.position = spawnPos.position;
         proj.transform.rotation = Quaternion.FromToRotation(Vector3.right, shootDir);
         proj.GetComponent<ProjectileController>().direction = shootDir.normalized;
         proj.GetComponent<ProjectileController>().UpgradeDamage(2 * damageLevel);
+        proj.SetActive(true);
     }
 
     public void DespawnProjectile(GameObject projectile)
