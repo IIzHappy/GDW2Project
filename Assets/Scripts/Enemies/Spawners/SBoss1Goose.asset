@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: SBoss1Goose
   m_EditorClassIdentifier: 
   _enemy: {fileID: 6790453613484793021, guid: 5ca3c8dd6b500584eab29e4dab57365f, type: 3}
+  _isBoss: 1

@@ -106,7 +106,7 @@ public class enemyManager : MonoBehaviour
         _spawnTimer -= _spawnDelay;
 
         //Spawn enemy/move on to next wave
-        if (_waveSpawned > _waveSpawns)
+        if (_waveSpawned >= _waveSpawns)
         {
             if (_enemyWaves.Count == 0)
             {
