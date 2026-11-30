@@ -234,24 +234,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 8375065995662261120}
   skins: []
-  healthBar: {fileID: 0}
-  shootCooldown: {fileID: 0}
-  dashCooldown: {fileID: 0}
-  upgradeScreen: {fileID: 0}
-  UIScreen: {fileID: 0}
-  LoseScreen: {fileID: 0}
   maxHP: 5
   curHP: 0
-  moveSpeed: 38
+  moveSpeed: 0
   upgradeSpeed: 2
+  _weapons: []
   baseAttackDelay: 1
-  weapon: {fileID: 7640569988138818722}
-  decals: {fileID: 0}
-  projectiles:
-  - {fileID: 2743244988897241797, guid: aa20a41a77df2fc4ba147104f14648dd, type: 3}
-  curProjectile: {fileID: 2743244988897241797, guid: aa20a41a77df2fc4ba147104f14648dd, type: 3}
   rotatePos: {fileID: 1586756669479595956}
-  spawnPos: {fileID: 3701055666040749363}
   animator: {fileID: 0}
   PlayerDeath: {fileID: 8300000, guid: ea8718d0a71de6249a70df1e17ab2e68, type: 3}
   PlayerDamage: {fileID: 8300000, guid: b8281da84d7afe54e95185bbe78b2164, type: 3}
@@ -291,7 +280,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f54ed4e226ef4d4ba77b83a8515df40, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _pc: {fileID: 5285285619105121044}
 --- !u!1 &7640569988138818722
 GameObject:
   m_ObjectHideFlags: 0

@@ -71,9 +71,9 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        dodgeTimer -= Time.deltaTime;
         if (dodge)
         {
-            dodgeTimer -= Time.deltaTime;
             if (dodgeTimer < 0)
             {
                 dodge = false;
@@ -84,7 +84,6 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            dodgeCooldown -= Time.deltaTime;
             UIManager.Instance.UpdateDodgeCD(dodgeCooldown / 3f);
         }
 
@@ -105,39 +104,36 @@ public class PlayerController : MonoBehaviour
                 enemy.StartRewinding();
             }
         }
-            move = move.normalized * moveSpeed;
-            rb.AddForce(move);
-            move = new Vector2(0, 0);
+        move = move.normalized * moveSpeed;
+        rb.AddForce(move);
+        move = new Vector2(0, 0);
 
-            mouseAim = Input.mousePosition - Camera.main.WorldToScreenPoint(transform.position) - rotatePos.position;
-            float angle = Mathf.Atan2(mouseAim.y, mouseAim.x) * Mathf.Rad2Deg;
+        mouseAim = Input.mousePosition - Camera.main.WorldToScreenPoint(transform.position) - rotatePos.position;
+        float angle = Mathf.Atan2(mouseAim.y, mouseAim.x) * Mathf.Rad2Deg;
 
-            rotatePos.rotation = Quaternion.AngleAxis(angle + 180, Vector3.forward);
-            if (Mathf.Abs(angle) < 90 && faceLeft)
-            {
-                Debug.Log("turn right");
-                faceLeft = false;
-                gameObject.GetComponent<SpriteRenderer>().flipX = true;
-                _weapons[_curWeapon].FlipWeapon();
-                
-            }
-            else if (Mathf.Abs(angle) > 90 && !faceLeft)
-            {
-                Debug.Log("turn left");
-                faceLeft = true;
-                gameObject.GetComponent<SpriteRenderer>().flipX = false;
-                _weapons[_curWeapon].FlipWeapon();
-            }
-            if (attackTimer <= 0)
-            {
-                Debug.Log("player attack");
-                AudioSource.PlayClipAtPoint(WeaponThrow, gameObject.transform.position);
-                _weapons[_curWeapon].SpawnProjectile(mouseAim, damageLevel);
-                attackTimer = attackDelay;
-            }
-            attackTimer -= Time.deltaTime;
-            UIManager.Instance.UpdateShootCD(attackTimer / attackDelay);
-        
+        rotatePos.rotation = Quaternion.AngleAxis(angle + 180, Vector3.forward);
+        if (Mathf.Abs(angle) < 90 && faceLeft)
+        {
+            faceLeft = false;
+            gameObject.GetComponent<SpriteRenderer>().flipX = true;
+            _weapons[_curWeapon].FlipWeapon();
+
+        }
+        else if (Mathf.Abs(angle) > 90 && !faceLeft)
+        {
+            faceLeft = true;
+            gameObject.GetComponent<SpriteRenderer>().flipX = false;
+            _weapons[_curWeapon].FlipWeapon();
+        }
+        if (attackTimer <= 0)
+        {
+            AudioSource.PlayClipAtPoint(WeaponThrow, gameObject.transform.position);
+            _weapons[_curWeapon].SpawnProjectile(mouseAim, damageLevel);
+            attackTimer = attackDelay;
+        }
+        attackTimer -= Time.deltaTime;
+        UIManager.Instance.UpdateShootCD(attackTimer / attackDelay);
+
     }
 
 
@@ -250,7 +246,7 @@ public class PlayerController : MonoBehaviour
 
     public void EndUpgrade()
     {
-        UIManager.Instance.UpgradeScreen(true);
+        UIManager.Instance.UpgradeScreen(false);
         Time.timeScale = 1;
     }
 

@@ -17,7 +17,7 @@ MonoBehaviour:
   - _waveDelay: 3
     _spawnDelay: 0.9
     _enemy: {fileID: 11400000, guid: a0180e293d4a0634982e3d7b94d38777, type: 2}
-    _count: 15
+    _count: 10
   - _waveDelay: 1
     _spawnDelay: 1
     _enemy: {fileID: 11400000, guid: 9f29980723d91f44b80c2dfc59979196, type: 2}

@@ -19,19 +19,17 @@ public class HealerGoose : EnemyController
             hasAttacked = true;
         }
         if (collision.gameObject.tag == "Enemy")
+        {
+            if (!hasAttacked && attackTimer <= 0)
             {
-                
-
-                if (!hasAttacked && attackTimer <= 0)
-                {
-                    attackTimer = attackDelay;
-                }
-                else if (attackTimer - Time.deltaTime <= 0)
-                {
-                    Attack();
-                    hasAttacked = true;
-                    attackTimer = attackDelay;
-                }
+                attackTimer = attackDelay;
+            }
+            else if (attackTimer - Time.deltaTime <= 0)
+            {
+                Attack();
+                hasAttacked = true;
+                attackTimer = attackDelay;
+            }
 
             if (attackTimer > 0 && !changed)
             {
@@ -39,7 +37,7 @@ public class HealerGoose : EnemyController
                 changed = true;
             }
         }
-        }
+    }
 
     protected override void Attack()
     {

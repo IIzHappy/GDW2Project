@@ -10,6 +10,7 @@ public class enemyManager : MonoBehaviour
     public static enemyManager Instance;
 
     public bool _spawning = false;
+    bool _waiting = false;
 
     float _spawnTimer;
     float _spawnDelay;
@@ -84,7 +85,8 @@ public class enemyManager : MonoBehaviour
 
     private void Update()
     {
-        if (!_spawning) return;
+        //Dirty flag, pause spawning until next wave starts
+        if (!_spawning || _waiting) return;
 
         //delay between waves
         if (_waveDelay > 0)
@@ -95,30 +97,41 @@ public class enemyManager : MonoBehaviour
 
         //spawning delay
         _spawnTimer += Time.deltaTime;
+        if (_spawnTimer < _spawnDelay) return;
+        _spawnTimer -= _spawnDelay;
 
-        if (_spawnTimer >= _spawnDelay)
+        //Spawn enemy/move on to next wave
+        if (_waveSpawned > _waveSpawns)
         {
-            _spawnTimer -= _spawnDelay;
-
-            if (_waveSpawned > _waveSpawns)
+            if (_enemyWaves.Count == 0)
             {
-                if (_player.childCount == 0)
-                {
-                    if (_enemyWaves.Count == 0) GameManager.Instance.LoadLevel();
-                    else LoadWave();
-                }
+                //Stop spawning logic
+                _waiting = true;
             }
-            else
-            {
-                SpawnEnemy(_waveEnemy);
-                _waveSpawned++;
-            }
+            else LoadWave();
+        }
+        else
+        {
+            SpawnEnemy(_waveEnemy);
+            _waveSpawned++;
         }
     }
 
     void SpawnEnemy(EnemySpawner spawner)
     {
         spawner.SpawnEnemy(GenerateSpawnPosition());
+    }
+
+    public void EnemyDeath(GameObject enemy)
+    {
+        Destroy(enemy);
+        //Dirty flag - pause spawning logic until all enemies for level are dead
+        if (_waiting && gameObject.transform.childCount <= 1)
+        {
+            Debug.Log("uyjkfyk");
+            GameManager.Instance.LoadLevel();
+            _waiting = false;
+        }
     }
 
     void GameOver(bool toss)

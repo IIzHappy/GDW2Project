@@ -4591,27 +4591,35 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: UpgradeHP
+      value: EndUpgrade
       objectReference: {fileID: 0}
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: EndUpgrade
+      value: UpgradeHP
       objectReference: {fileID: 0}
     - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: PlayerController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 990308336268100696, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_IntArgument
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 1837031298535793909, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -4631,23 +4639,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: UpgradeSpeed
+      value: EndUpgrade
       objectReference: {fileID: 0}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: EndUpgrade
+      value: UpgradeSpeed
       objectReference: {fileID: 0}
     - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -4657,25 +4669,33 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_FloatArgument
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 1949829932605991554, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_FloatArgument
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 3789705151812928517, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: UpgradeArmour
+      value: EndUpgrade
       objectReference: {fileID: 0}
     - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: EndUpgrade
+      value: UpgradeArmour
       objectReference: {fileID: 0}
     - target: {fileID: 4241139460858336335, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -4687,6 +4707,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
@@ -4696,11 +4720,11 @@ PrefabInstance:
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
@@ -4711,11 +4735,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: UpgradeAttackSpeed
+      value: EndUpgrade
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: EndUpgrade
+      value: UpgradeAttackSpeed
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
@@ -4738,6 +4762,10 @@ PrefabInstance:
       value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_FloatArgument
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4353276724750281360, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
@@ -4749,9 +4777,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 5783008597470655766, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
@@ -4760,11 +4796,11 @@ PrefabInstance:
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1805637336}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
@@ -4775,15 +4811,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: UpgradeAttackDamage
+      value: EndUpgrade
       objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: EndUpgrade
+      value: UpgradeAttackDamage
       objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
       value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PlayerController, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 6151301709763532855, guid: f56841ecb75d73542af8c7d95f1843b0, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
@@ -8718,6 +8758,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 48bcc053b53ab5d41b7d4c7dffbcbcfb, type: 3}
+--- !u!114 &1805637336 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3337105503227039443, guid: 48bcc053b53ab5d41b7d4c7dffbcbcfb, type: 3}
+  m_PrefabInstance: {fileID: 1805637335}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38914749e762b924eaa0a85d75aa954c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1811719425
 PrefabInstance:
   m_ObjectHideFlags: 0

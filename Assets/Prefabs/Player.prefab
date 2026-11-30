@@ -955,7 +955,7 @@ MonoBehaviour:
   skins: []
   maxHP: 5
   curHP: 0
-  moveSpeed: 38
+  moveSpeed: 10
   upgradeSpeed: 2
   _weapons:
   - {fileID: 4461702485566542384}

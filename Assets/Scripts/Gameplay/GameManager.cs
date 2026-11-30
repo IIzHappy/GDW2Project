@@ -50,8 +50,8 @@ public class GameManager : MonoBehaviour
             SceneManager.LoadScene(_curScene);
             PlayerController.Instance.UpdateLevel(_curScene - 1);
         }
-
         enemyManager.Instance.LoadLevel(_levels[_curLevel]._enemySpawns);
+        if (PlayerController.Instance != null) PlayerController.Instance.StartUpgrade();
         _curLevel++;
     }
 
