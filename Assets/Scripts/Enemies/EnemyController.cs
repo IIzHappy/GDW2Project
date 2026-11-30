@@ -24,7 +24,9 @@ public class EnemyController : MonoBehaviour
     protected float attackTimer = 0;
     protected bool hasAttacked = false;
     public float pauseTime; //Time before enemy starts chasing player after pausing
-   protected float pauseTimer = 0;
+    protected float pauseTimer = 0;
+
+    public bool _isBoss = false;
 
     public  AudioClip quack;
     public AudioClip death;
@@ -41,6 +43,8 @@ public class EnemyController : MonoBehaviour
     void FixedUpdate()
     {
         FindPlayer();
+
+        //flip sprite based on direction
         if (toPlayer.x > 0 && faceLeft)
         {
             faceLeft = false;
@@ -95,6 +99,7 @@ public class EnemyController : MonoBehaviour
         }
     }
 
+    //Checks if the player is within range to attack
     protected virtual void FindPlayer()
     {
         toPlayer = player.transform.position - transform.position;
@@ -122,7 +127,8 @@ public class EnemyController : MonoBehaviour
             {
                 Instantiate(drop, transform.position, Quaternion.Euler(0, 0, 0));
             }
-            enemyManager.Instance.EnemyDeath(this.gameObject);
+            enemyManager.Instance.EnemyDeath(_isBoss);
+            Destroy(gameObject);
         }
     }
     public virtual void Heal(int healing)

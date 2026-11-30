@@ -1,6 +1,7 @@
 using NUnit.Framework;
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -15,6 +16,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] Image healthBar;
     [SerializeField] Image shootCooldown;
     [SerializeField] Image dashCooldown;
+    [SerializeField] TMP_Text progressText;
 
     [SerializeField] GameObject WinScreen;
     [SerializeField] GameObject LoseScreen;
@@ -60,6 +62,22 @@ public class UIManager : MonoBehaviour
     public void UpdateDodgeCD(float fillAmount)
     {
         dashCooldown.fillAmount = fillAmount;
+    }
+
+    public void UpdateProgress(int waves, int enemies, int bosses)
+    {
+        if (bosses == 0)
+        {
+            if (enemies == 0)
+            {
+                if (waves == 1) progressText.SetText("Survived level!");
+                else progressText.SetText("Geese incoming...");
+            }
+            else progressText.SetText($"Waves remaining: {waves}\tEnemies left: {enemies}");
+        }
+            
+        else if (bosses == 1) progressText.SetText("DEFEAT THE BOSS");
+        else progressText.SetText("DEFEAT THE BOSSES");
     }
 
     public void UpgradeScreen(bool active)

@@ -20,6 +20,9 @@ public class enemyManager : MonoBehaviour
     int _waveSpawns;
     int _waveSpawned;
 
+    int enemyCount = 0;
+    int bossCount = 0;
+
     LayerMask _colCheckLayer;
     Collider2D _colCheck;
     [SerializeField] float _spawnDistance = 10f;
@@ -70,6 +73,7 @@ public class enemyManager : MonoBehaviour
             _enemyWaves.Enqueue(wave);
         }
         LoadWave();
+        if (UIManager.Instance != null) UIManager.Instance.UpdateProgress(_enemyWaves.Count + 1, enemyCount, bossCount);
     }
 
     public void LoadWave()
@@ -122,13 +126,21 @@ public class enemyManager : MonoBehaviour
         spawner.SpawnEnemy(GenerateSpawnPosition());
     }
 
-    public void EnemyDeath(GameObject enemy)
+    public void EnemySpawned(bool _isBoss)
     {
-        Destroy(enemy);
+        if (_isBoss) bossCount++;
+        else enemyCount++;
+        UIManager.Instance.UpdateProgress(_enemyWaves.Count + 1, enemyCount, bossCount);
+    }
+
+    public void EnemyDeath(bool _isBoss)
+    {
+        if (_isBoss) bossCount--;
+        else enemyCount--;
+        UIManager.Instance.UpdateProgress(_enemyWaves.Count + 1, enemyCount, bossCount);
         //Dirty flag - pause spawning logic until all enemies for level are dead
-        if (_waiting && gameObject.transform.childCount <= 1)
+        if (_waiting && bossCount == 0 && enemyCount == 0)
         {
-            Debug.Log("uyjkfyk");
             GameManager.Instance.LoadLevel();
             _waiting = false;
         }
